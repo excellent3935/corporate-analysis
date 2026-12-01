@@ -333,6 +333,28 @@ REPORTS += [
  ('slb.html', 'slb', [CONTENT + "/slb/body.html"], 'SLB 기업분석', 'SLB', 'SLB N.V.', '에너지', '매출 $94.5억(+6%), 중동 회복과 해양 확대 · CTA -0.50', '#fff7ed', '유전 서비스', 'https://www.slb.com'),
  ('newmont.html', 'nem', [CONTENT + "/nem/body.html"], 'Newmont 기업분석', 'NEM', 'Newmont Corporation', '소재', '조정 EPS $2.20(3Q 기록), FCF $19.1억 · CTA -0.50', '#fefce8', '금 광업', 'https://www.newmont.com'),
 ]
+REPORTS += [
+ ('mmm.html', 'mmm', [CONTENT + "/mmm/body.html"], '3M 기업분석', 'MMM', '3M Company', '산업재', '조정 EPS $2.50(+12%), 연간 가이던스 $9.10~9.15로 상향 · CTA +1.00', '#fefce8', '소재 기반 산업재', 'https://www.3m.com'),
+ ('gm.html', 'gm', [CONTENT + "/gm/body.html"], 'General Motors 기업분석', 'GM', 'General Motors Company', '소비재', 'EBIT-조정 $41.1억(+21.6%), 자사주 $200억 새 승인 · CTA +0.50', '#fffbeb', '자동차 제조', 'https://www.gm.com'),
+ ('chipotle.html', 'cmg', [CONTENT + "/cmg/body.html"], 'Chipotle 기업분석', 'CMG', 'Chipotle Mexican Grill, Inc.', '소비재', '동일매장 +2.1%, 거래 3분기 연속 증가, 영업마진 13.7% · CTA +0.50', '#fffbeb', '패스트캐주얼 외식', 'https://www.chipotle.com'),
+ ('cvs.html', 'cvs', [CONTENT + "/cvs/body.html"], 'CVS Health 기업분석', 'CVS', 'CVS Health Corporation', '헬스케어', '조정 EPS $2.09(+30.6%), 연간 $8.20 이상으로 상향 · CTA -0.75', '#f0fdf4', '보험·약국·약국혜택관리', 'https://www.cvshealth.com'),
+ ('cigna.html', 'ci', [CONTENT + "/ci/body.html"], 'Cigna Group 기업분석', 'CI', 'The Cigna Group', '헬스케어', '조정 EPS $7.98, 연간 최소 $30.60로 상향 · CTA -0.50', '#f0fdf4', '건강보험·약국혜택관리', 'https://www.thecignagroup.com'),
+ ('hca.html', 'hca', [CONTENT + "/hca/body.html"], 'HCA Healthcare 기업분석', 'HCA', 'HCA Healthcare, Inc.', '헬스케어', '매출 $198.5억(+3.6%), 조정 EPS $7.22, 2026 가이던스 상단 예상 · CTA +0.75', '#f0fdf4', '병원 운영', 'https://hcahealthcare.com'),
+ ('emerson.html', 'emr', [CONTENT + "/emr/body.html"], 'Emerson 기업분석', 'EMR', 'Emerson Electric Co.', '산업재', '수주 +14%, 조정 EPS $1.86(+15%), FY27 조정 EPS $7.25 제시 · CTA +0.75', '#fefce8', '산업 자동화', 'https://www.emerson.com'),
+ ('itw.html', 'itw', [CONTENT + "/itw/body.html"], 'Illinois Tool Works 기업분석', 'ITW', 'Illinois Tool Works Inc.', '산업재', '영업마진 27.8% 역대 최고, 연간 EPS 가이던스 $11.45~11.55로 상향 · CTA +1.00', '#fefce8', '분산형 산업 제조', 'https://www.itw.com'),
+ ('csx.html', 'csx', [CONTENT + "/csx/body.html"], 'CSX 기업분석', 'CSX', 'CSX Corporation', '산업재', '매출 $40.2억(+12%) 사상 최고, 영업마진 39.1%, 조정 EPS +30% · CTA +0.75', '#fefce8', '화물 철도', 'https://www.csx.com'),
+ ('eog.html', 'eog', [CONTENT + "/eog/body.html"], 'EOG Resources 기업분석', 'EOG', 'EOG Resources, Inc.', '에너지', '조정 EPS $4.87(+80%), 잉여현금 $21.8억, 배당 8% 인상 · CTA +0.50', '#fff7ed', '셰일 석유·가스', 'https://www.eogresources.com'),
+ ('adp.html', 'adp', [CONTENT + "/adp/body.html"], 'ADP 기업분석', 'ADP', 'Automatic Data Processing, Inc.', '소프트웨어', '매출 $54.9억(+6%), 조정 EPS $2.82(+13%), FY27 가이던스 상향 · CTA +1.00', '#eef2ff', '급여·인사 서비스', 'https://www.adp.com'),
+ ('bd.html', 'bdx', [CONTENT + "/bdx/body.html"], 'BD 기업분석', 'BDX', 'Becton, Dickinson and Company', '헬스케어', '매출 $52.7억(+5.4%), 조정 EPS $4.15(+27.3%), FY27 조정 EPS $13.10~13.30 · CTA +1.00', '#f0fdf4', '의료기기', 'https://www.bd.com'),
+ ('zoetis.html', 'zts', [CONTENT + "/zts/body.html"], 'Zoetis 기업분석', 'ZTS', 'Zoetis Inc.', '헬스케어', '매출 −1%, 조정 EPS $1.75(+3%), 연간 조정 EPS 가이던스 $6.25~6.35로 상향 · CTA +0.25', '#f0fdf4', '동물 건강', 'https://www.zoetis.com'),
+ ('colgate.html', 'cl', [CONTENT + "/cl/body.html"], 'Colgate-Palmolive 기업분석', 'CL', 'Colgate-Palmolive Company', '소비재', '유기 성장 +3.6%, Base Business EPS $0.97(+7%), 연간 EPS 가이던스 상향 · CTA +1.00', '#fffbeb', '구강·퍼스널케어', 'https://www.colgatepalmolive.com'),
+ ('americantower.html', 'amt', [CONTENT + "/amt/body.html"], 'American Tower 기업분석', 'AMT', 'American Tower Corporation', '부동산', 'AFFO/주 $2.87(+3.2%), 유기 임차 청구 +1.1%, 데이터센터 +16.3% · CTA +0.50', '#ecfeff', '통신탑 리츠', 'https://www.americantower.com'),
+ ('marriott.html', 'mar', [CONTENT + "/mar/body.html"], 'Marriott International 기업분석', 'MAR', 'Marriott International, Inc.', '소비재', 'RevPAR +6.5%, 조정 EPS $3.02(+22%), 가이던스 상향 · CTA +1.00', '#fffbeb', '호텔 브랜드·프랜차이즈', 'https://www.marriott.com'),
+ ('fortinet.html', 'ftnt', [CONTENT + "/ftnt/body.html"], 'Fortinet 기업분석', 'FTNT', 'Fortinet, Inc.', '사이버 보안', '매출 $20.8억(+20%), 청구액 +29%, 비GAAP EPS $0.91(+23%) · CTA +0.00', '#fdf2f8', '네트워크 보안', 'https://www.fortinet.com'),
+ ('airproducts.html', 'apd', [CONTENT + "/apd/body.html"], 'Air Products 기업분석', 'APD', 'Air Products and Chemicals, Inc.', '소재', '조정 EPS $13.45(+12%), 설비투자 $33억(−$18억), FY27 조정 EPS $14.15~14.50 · CTA +1.00', '#fefce8', '산업 가스', 'https://www.airproducts.com'),
+ ('ecolab.html', 'ecl', [CONTENT + "/ecl/body.html"], 'Ecolab 기업분석', 'ECL', 'Ecolab Inc.', '소재', '유기 성장 +7%, 조정 EPS $2.18, 2026 조정 EPS $8.10~8.20 · CTA +1.00', '#fefce8', '물·위생 솔루션', 'https://www.ecolab.com'),
+ ('sherwinwilliams.html', 'shw', [CONTENT + "/shw/body.html"], 'Sherwin-Williams 기업분석', 'SHW', 'The Sherwin-Williams Company', '소재', '매출 $68.6억(+7.9%), 조정 EPS $3.63(+1.1%), 마진 압박 · CTA +1.00', '#fefce8', '페인트·코팅', 'https://www.sherwin-williams.com'),
+]
 REPORTS.sort(key=lambda r: -(_CAP.get(r[4]) or 0))
 
 def _pbase(tk):
@@ -356,6 +378,8 @@ EXCH.update({"BLK": "NYSE", "APH": "NYSE", "WELL": "NYSE", "UNP": "NYSE", "DE": 
 LOGO.update({"XOM": "exxon", "PG": "procter-and-gamble", "CVX": "chevron", "HD": "home-depot", "CSCO": "cisco", "PM": "philip-morris", "MS": "morgan-stanley", "CAT": "caterpillar", "GS": "goldman-sachs", "TMO": "thermo-fisher-scientific", "LIN": "linde", "GILD": "gilead", "MCD": "mcdonalds", "TMUS": "t-mobile", "NEE": "nextera-energy", "VZ": "verizon", "ABT": "abbott", "AMGN": "amgen", "T": "at-and-t", "DIS": "walt-disney"})
 LOGO.update({"BLK": "blackrock", "APH": "amphenol", "WELL": "welltower-indrn", "UNP": "union-pacific", "DE": "deere", "DHR": "danaher", "PFE": "pfizer", "SCHW": "schwab", "COP": "conocophillips", "TJX": "tjx-cos", "ISRG": "intuitive-surgical", "BX": "blackstone", "CB": "chubb", "VRTX": "vertex-pharmaceutical", "ACN": "accenture", "PGR": "progressive-ohio", "ETN": "eaton", "IBKR": "interactive-brokers-group", "SPGI": "s-and-p-global", "MDT": "medtronic"})
 LOGO.update({"ADBE": "adobe", "BKNG": "booking", "UPS": "united-parcel", "LOW": "lowe-s", "SBUX": "starbucks", "BMY": "bristol-myers-squibb", "REGN": "regeneron-pharmaceuticals", "SYK": "stryker", "BSX": "boston-scientific", "CDNS": "cadence-design-systems", "MO": "altria", "MDLZ": "mondelez", "CME": "cme", "ICE": "intercontinental-exchange", "SO": "southern", "DUK": "duke-energy", "GD": "general-dynamics", "NOC": "northrop-grumman", "SLB": "schlumberger", "NEM": "newmont"})
+EXCH.update({"MMM": "NYSE", "CMG": "NYSE", "CVS": "NYSE", "CI": "NYSE", "HCA": "NYSE", "EMR": "NYSE", "ITW": "NYSE", "EOG": "NYSE", "BDX": "NYSE", "ZTS": "NYSE", "CL": "NYSE", "AMT": "NYSE", "APD": "NYSE", "ECL": "NYSE", "SHW": "NYSE"})
+LOGO.update({"MMM": "3m", "GM": "general-motors", "CMG": "chipotle-mexican-grill", "CVS": "cvs-health", "CI": "cigna", "HCA": "hca-healthcare", "EMR": "emerson", "ITW": "illinois-tool-works", "CSX": "csx", "EOG": "eog", "ADP": "automatic-data-processing", "BDX": "becton-dickinson", "ZTS": "zoetis", "CL": "colgate-palmolive", "AMT": "american-tower", "MAR": "marriott", "FTNT": "fortinet", "APD": "air-products-and-chemicals", "ECL": "ecolab", "SHW": "sherwin-williams"})
 def _icon(r):
     tk = r[4]; mono = f'<span class="mono">{MONO.get(tk, tk)}</span>'
     if tk == "000660": return f'<img class="logo" src="skh/logo.png" alt="{r[5]} 로고">'
@@ -978,6 +1002,9 @@ ADJ_PEG = {
     "ACHR": {"mode": "none", "note": "적자라 산출 불가"},
     "ONDS": {"mode": "none", "note": "TTM EPS가 1Q26 영업외 이익 때문에 흑자로 왜곡돼 산출 불가"},
     "UMAC": {"mode": "none", "note": "적자라 산출 불가"},
+    "GM": {"mode": "side", "note": "조정 EPS 기준 PEG. GAAP은 EV 구조조정 비용으로 변동이 커 산출 불가"},
+    "CVS": {"mode": "side", "note": "조정 EPS 기준 PEG. 트레이딩뷰 PEG 0.00은 GAAP EPS 적자→흑자 기저 효과"},
+    "BDX": {"mode": "side", "note": "조정 EPS 기준 PEG. GAAP은 분사·일회성으로 성장률 음수라 산출 불가"},
 }
 
 def peg_board():
@@ -1183,6 +1210,7 @@ KO_ALIAS.update({"AAOI": "어플라이드 옵토일렉트로닉스 aoi 광트랜
 KO_ALIAS.update({"BLK": "블랙록 blackrock 아이셰어즈 ishares", "APH": "암페놀 amphenol 커넥터", "WELL": "웰타워 welltower 시니어하우징 리츠", "UNP": "유니온퍼시픽 유니언퍼시픽 union pacific 철도", "DE": "디어 존디어 deere 농기계", "DHR": "다나허 danaher 생명과학", "PFE": "화이자 pfizer 제약", "SCHW": "찰스슈왑 슈왑 charles schwab", "COP": "코노코필립스 conocophillips 석유", "TJX": "티제이엑스 tjx 티제이맥스 마샬", "ISRG": "인튜이티브서지컬 인튜이티브 intuitive surgical 다빈치", "BX": "블랙스톤 blackstone 사모펀드", "CB": "처브 chubb 보험", "VRTX": "버텍스 vertex 낭포성섬유증", "ACN": "액센츄어 accenture 컨설팅", "PGR": "프로그레시브 progressive 자동차보험", "ETN": "이튼 eaton 전력", "IBKR": "인터랙티브브로커스 인터랙티브 브로커스 ibkr", "SPGI": "에스앤피글로벌 s&p global spgi 신용평가", "MDT": "메드트로닉 medtronic 의료기기"})
 EXCH.update({"UPS": "NYSE", "LOW": "NYSE", "BMY": "NYSE", "SYK": "NYSE", "BSX": "NYSE", "MO": "NYSE", "ICE": "NYSE", "SO": "NYSE", "DUK": "NYSE", "GD": "NYSE", "NOC": "NYSE", "SLB": "NYSE", "NEM": "NYSE"})
 KO_ALIAS.update({"ADBE": "어도비 adobe 포토샵 파이어플라이", "BKNG": "부킹홀딩스 부킹닷컴 booking holdings 아고다", "UPS": "유피에스 ups 유나이티드파슬 택배", "LOW": "로우스 로위스 lowes 홈임프루브먼트", "SBUX": "스타벅스 starbucks 커피", "BMY": "브리스톨마이어스스퀴브 브리스톨 bms 엘리퀴스 옵디보", "REGN": "리제네론 regeneron 아일리아 듀픽센트", "SYK": "스트라이커 stryker 인공관절", "BSX": "보스턴사이언티픽 보스턴 사이언티픽 boston scientific", "CDNS": "케이던스 cadence eda 반도체설계", "MO": "알트리아 altria 담배 말보로", "MDLZ": "몬델리즈 mondelez 오레오 캐드버리", "CME": "씨엠이 cme 시카고상업거래소 선물", "ICE": "인터콘티넨탈익스체인지 ice 뉴욕증권거래소 nyse", "SO": "서던컴퍼니 서던 southern company 전력", "DUK": "듀크에너지 duke energy 전력", "GD": "제너럴다이내믹스 general dynamics 걸프스트림 잠수함", "NOC": "노스롭그루먼 노스럽그러먼 northrop grumman b-21", "SLB": "슐럼버거 slb 유전서비스", "NEM": "뉴몬트 newmont 금광 gold"})
+KO_ALIAS.update({"MMM": "쓰리엠 3m 접착제 포스트잇", "GM": "제너럴모터스 gm 쉐보레 캐딜락", "CMG": "치폴레 chipotle 부리토", "CVS": "씨브이에스 cvs 에트나 aetna", "CI": "시그나 cigna 에버노스", "HCA": "에이치씨에이 hca 병원", "EMR": "에머슨 emerson 자동화", "ITW": "일리노이툴웍스 itw", "CSX": "씨에스엑스 csx 철도", "EOG": "이오지 eog 셰일", "ADP": "에이디피 adp 급여", "BDX": "비디 벡턴디킨슨 bd bdx", "ZTS": "조에티스 zoetis 동물약", "CL": "콜게이트 colgate 치약 힐스", "AMT": "아메리칸타워 american tower 통신탑", "MAR": "메리어트 marriott 호텔", "FTNT": "포티넷 fortinet 방화벽", "APD": "에어프로덕츠 air products 산업가스 수소", "ECL": "에코랩 ecolab 물처리", "SHW": "셔윈윌리엄스 sherwin williams 페인트"})
 
 def cover(r):  # 작은 정사각 타일
     f, d, src, title, tk, comp, tag, sub, bg, line, url = r
