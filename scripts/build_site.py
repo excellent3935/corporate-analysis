@@ -153,7 +153,7 @@ REPORTS = [  # file, folder, srcs, title, ticker, company, tag, sub, cover bg, s
  ("samsung.html", "sec", [CONTENT + "/sec/body.html"], "삼성전자 기업분석", "005930", "삼성전자", "반도체", "영업이익 107조 · EV/영업이익 2.8배 · CTA -0.50", "#eff6ff", "반도체·전자", "https://www.samsung.com/sec"),
  ("skhynix.html", "skh", [CONTENT + "/skh/body.html"], "SK하이닉스 기업분석", "000660", "SK하이닉스", "반도체", "영업이익률 80% · EV/EBITDA 2.6배 · CTA -0.50", "#fef2f2", "메모리 반도체", "https://www.skhynix.com"),
  ("tsmc.html", "tsm", [CONTENT + "/tsm/body.html"], "TSMC 기업분석", "TSM", "Taiwan Semiconductor Manufacturing Co.", "반도체", "3Q26 매출 +41% · PER 24.2배 · CTA -0.50", "#f0fdfa", "반도체 위탁생산", "https://www.tsmc.com"),
- ("broadcom.html", "avgo", [CONTENT + "/avgo/body.html"], "Broadcom 기업분석", "AVGO", "Broadcom Inc.", "반도체", "AI +221% · PER 37.5배 · CTA -1.00", "#fff1f2", "반도체·소프트웨어", "https://www.broadcom.com"),
+ ("broadcom.html", "avgo", [CONTENT + "/avgo/body.html"], "Broadcom 기업분석", "AVGO", "Broadcom Inc.", "반도체", "FY26Q4 매출 +97% · AI 반도체 +245% · CTA -1.00", "#fff1f2", "반도체·소프트웨어", "https://www.broadcom.com"),
  ("amd.html", "amd", [CONTENT + "/amd/body.html"], "AMD 기업분석", "AMD", "Advanced Micro Devices, Inc.", "반도체", "데이터센터 +97% · PER 97.6배 · CTA -0.25", "#f1f5f9", "반도체", "https://www.amd.com"),
  ("intel.html", "intc", [CONTENT + "/intc/body.html"], "Intel 기업분석", "INTC", "Intel Corporation", "반도체", "DCAI +78% · GAAP 적자 · CTA -0.50", "#eef6ff", "반도체", "https://www.intel.com"),
  ("qualcomm.html", "qcom", [CONTENT + "/qcom/body.html"], "Qualcomm 기업분석", "QCOM", "QUALCOMM Incorporated", "반도체", "자동차 +89% · 핸드셋 -26% · 데이터센터 $5B", "#f0f4ff", "반도체(팹리스)", "https://www.qualcomm.com"),
@@ -192,7 +192,7 @@ REPORTS = [  # file, folder, srcs, title, ticker, company, tag, sub, cover bg, s
  ("unitedhealth.html", "unh", [CONTENT + "/unh/body.html"], "UnitedHealth 기업분석", "UNH", "UnitedHealth Group Incorporated", "헬스케어", "이익 V자 회복 · MCR 88.4%", "#f0f9ff", "건강보험·의료", "https://www.unitedhealthgroup.com"),
  ("cocacola.html", "ko", [CONTENT + "/ko/body.html"], "Coca-Cola 기업분석", "KO", "The Coca-Cola Company", "소비재", "3Q 판매량 +5% · PEG 2.34(조정 약 2.5) · CTA +1.00", "#fef2f2", "음료", "https://www.coca-colacompany.com"),
  ("walmart.html", "wmt", [CONTENT + "/wmt/body.html"], "Walmart 기업분석", "WMT", "Walmart Inc.", "소비재", "FY27 3분기 매출 +5.2%, 가이던스 상향 · PER 49.6배", "#eff6ff", "유통", "https://corporate.walmart.com"),
- ("costco.html", "cost", [CONTENT + "/cost/body.html"], "Costco 기업분석", "COST", "Costco Wholesale Corporation", "소비재", "회원비 = 영업이익 51% · PER 51배", "#fef2f2", "회원제 유통", "https://www.costco.com"),
+ ("costco.html", "cost", [CONTENT + "/cost/body.html"], "Costco 기업분석", "COST", "Costco Wholesale Corporation", "소비재", "FY27 1Q 동일매장 +11.0% · 회원비 +6.2% · CTA +1.00", "#fef2f2", "회원제 유통", "https://www.costco.com"),
  ("ionq.html", "ionq", [CONTENT + "/ionq/body.html"], "IonQ 기업분석", "IONQ", "IonQ, Inc.", "양자", "양자 · 매출 +336% · 런웨이 약 3년", "#f5f3ff", "양자컴퓨팅", "https://ionq.com"),
  ("ibm.html", "ibm", [CONTENT + "/ibm/body.html"], "IBM 기업분석", "IBM", "International Business Machines Corporation", "소프트웨어", "현금 창출 · 조정 PEG 1.65 · CTA +0.50", "#eef2ff", "IT 서비스·소프트웨어", "https://www.ibm.com"),
  ("unusual-machines.html", "umac", [CONTENT + "/umac/body.html"], "Unusual Machines 기업분석", "UMAC", "Unusual Machines, Inc.", "드론", "미국산 드론 부품 · 매출 +551% · CTA -0.50", "#f0fdf4", "드론 부품", "https://unusualmachines.com"),
@@ -241,7 +241,7 @@ REPORTS = [  # file, folder, srcs, title, ticker, company, tag, sub, cover bg, s
  ("netflix.html", "nflx", [CONTENT + "/nflx/body.html"], "Netflix 기업분석", "NFLX", "Netflix, Inc.", "빅테크", "3Q 매출 +12% · PEG 0.41(일회성 제외 약 0.96) · CTA -1.00", "#fef2f2", "스트리밍", "https://www.netflix.com"),
  ("cerebras.html", "cbrs", [CONTENT + "/cbrs/body.html"], "Cerebras 기업분석", "CBRS", "Cerebras Systems Inc.", "반도체", "3Q 코어 매출 +70% · PEG 산출 불가 · CTA -1.00", "#faf5ff", "AI 추론 인프라", "https://www.cerebras.ai"),
  ("astera-labs.html", "alab", [CONTENT + "/alab/body.html"], "Astera Labs 기업분석", "ALAB", "Astera Labs, Inc.", "반도체", "3Q 매출 +154% · PEG 0.73 · CTA -0.50", "#f0f9ff", "AI 연결 반도체", "https://www.asteralabs.com"),
- ("synopsys.html", "snps", [CONTENT + "/snps/body.html"], "Synopsys 기업분석", "SNPS", "Synopsys, Inc.", "소프트웨어", "FQ3 매출 +42% · 비GAAP 영업이익률 41.6% · CTA +0.50", "#eef2ff", "반도체 설계 소프트웨어", "https://www.synopsys.com"),
+ ("synopsys.html", "snps", [CONTENT + "/snps/body.html"], "Synopsys 기업분석", "SNPS", "Synopsys, Inc.", "소프트웨어", "FY26 4Q 매출 +16% · 백로그 약 $140억 · CTA -0.25", "#eef2ff", "반도체 설계 소프트웨어", "https://www.synopsys.com"),
  ("verisign.html", "vrsn", [CONTENT + "/vrsn/body.html"], "VeriSign 기업분석", "VRSN", "VeriSign, Inc.", "소프트웨어", "영업이익률 67% · PEG 4.07 · CTA +1.00", "#f0f9ff", "도메인 레지스트리", "https://www.verisign.com"),
  ("credo.html", "crdo", [CONTENT + "/crdo/body.html"], "Credo Technology 기업분석", "CRDO", "Credo Technology Group Holding Ltd", "반도체", "FY27 2Q 매출 +101.5% · 비GAAP EPS $1.36 · CTA -1.00", "#ecfdf5", "AI 연결 반도체", "https://www.credosemi.com"),
  ("onsemi.html", "on", [CONTENT + "/on/body.html"], "onsemi 기업분석", "ON", "ON Semiconductor Corporation", "반도체", "3Q AI 데이터센터 +175% · GAAP PEG 0.35(조정 약 2.5) · CTA -0.75", "#ecfdf5", "전력·센서 반도체", "https://www.onsemi.com"),
@@ -312,7 +312,7 @@ REPORTS += [
  ("applied-optoelectronics.html", "aaoi", [CONTENT + "/aaoi/body.html"], "Applied Optoelectronics 기업분석", "AAOI", "Applied Optoelectronics, Inc.", "광통신", "3Q 매출 $269.9M(+127%) · 첫 GAAP 흑자 · 신규 ATM $550M · CTA -0.75", "#eff6ff", "광 트랜시버 · CATV", "https://www.ao-inc.com"),
 ]
 REPORTS += [
- ('adobe.html', 'adbe', [CONTENT + "/adbe/body.html"], 'Adobe 기업분석', 'ADBE', 'Adobe Inc.', '소프트웨어', '매출 $67.6억(+13%), AI-first ARR $6.5억 돌파 · CTA -1.00', '#eef2ff', '크리에이티브·문서 소프트웨어', 'https://www.adobe.com'),
+ ('adobe.html', 'adbe', [CONTENT + "/adbe/body.html"], 'Adobe 기업분석', 'ADBE', 'Adobe Inc.', '소프트웨어', '4Q FY26 매출 +11% · FY27 ARR 성장 약 3% 제시 · CTA -1.00', '#eef2ff', '크리에이티브·문서 소프트웨어', 'https://www.adobe.com'),
  ('booking.html', 'bkng', [CONTENT + "/bkng/body.html"], 'Booking Holdings 기업분석', 'BKNG', 'Booking Holdings Inc.', '소비재', '객실 박수 3.45억(+7%), 조정 EPS $4.66(+17%) · CTA -1.00', '#fffbeb', '온라인 여행 예약', 'https://www.bookingholdings.com'),
  ('ups.html', 'ups', [CONTENT + "/ups/body.html"], 'UPS 기업분석', 'UPS', 'United Parcel Service, Inc.', '산업재', '매출 $229억(+6.7%), 조정 EPS $1.69, 연간 가이던스 상향 · CTA +0.75', '#fefce8', '택배·물류', 'https://www.ups.com'),
  ('lowes.html', 'low', [CONTENT + "/low/body.html"], "Lowe's 기업분석", 'LOW', "Lowe's Companies, Inc.", '소비재', '매출 +9.3%, 비교 매장 매출 +1.8%, 조정 EPS $3.10 · CTA +0.50', '#fffbeb', '주택 개량 소매', 'https://www.lowes.com'),
@@ -934,6 +934,9 @@ def _peg_data(r):  # 각 보고서 본문의 동종업계 비교표(트레이딩
 # 일회성 비용·비교 기저 왜곡으로 트레이딩뷰 PEG가 없거나 낮게 나온 종목의 조정 EPS 기준 값. 모두 해당 기업 보고서 PEG 심층 표의 수치.
 #  main: 조정 EPS 기준 PEG를 PEG 칸에 넣는다 / side: PEG 칸은 그대로 두고 비고에 일회성 비용 제외 PEG를 적는다 / none: 조정해도 산출 불가
 ADJ_PEG = {
+    "SNPS": {"mode": "main", "peg": 1.51, "per": "28.6배", "gr": "+19%", "note": "조정 EPS 기준(최근 4분기 $15.45 vs 직전 $12.99). GAAP EPS는 인수 상각비로 TTM이 전년보다 낮아 PEG 산출 불가"},
+    "COST": {"mode": "gain", "peg": 3.76, "per": "50.4배", "gr": "+13%", "why": "관세 환급·특별배당 세금 효과 제외(내 계산, 전년 기저는 그대로). 일회성 포함 GAAP PEG 2.79"},
+    "ADBE": {"mode": "main", "peg": 0.49, "per": "8.3배", "gr": "+17%", "note": "조정 EPS 기준(최근 4분기 $24.53 vs 직전 $20.95). GAAP 기준 PEG 1.18(TTM EPS +9.5%). FY27 ARR 성장 약 3% 제시로 앞으로의 성장은 둔화"},
     "ANT": {"mode": "none", "note": "TTM EPS 음수(순손실 대부분은 전환사채 평가손실)이고 조정 EPS 미발표라 산출 불가"},
     "BX": {"mode": "side", "note": "분배가능이익(DE) 기준 PEG 약 2.44(성장 +8%). GAAP 기준 0.90은 GAAP EPS 증가율 +29% 효과"},
     "COF": {"mode": "main", "peg": 0.79, "per": "9.3배", "gr": "+11.8%", "note": "조정 EPS 기준 PEG(보고서 PEG 심층 표). 트레이딩뷰 PEG 0.02는 디스커버 인수 전 순손실 기저 효과"},
