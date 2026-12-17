@@ -1,0 +1,16 @@
+{
+ "asof": "2026-12-17 09:17 UTC",
+ "count": 1,
+ "stale": [
+  {
+   "eps_est": "$1.56",
+   "eps_reported": "$1.68",
+   "folder": "orcl",
+   "included_up_to": "없음",
+   "period": "Nov/2026",
+   "reported_day": "2026-12-14",
+   "sec": null,
+   "tk": "ORCL"
+  }
+ ]
+}
