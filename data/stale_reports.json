@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17 09:17 UTC",
+ "asof": "2026-12-17 09:18 UTC",
  "count": 1,
  "stale": [
   {
@@ -9,7 +9,14 @@
    "included_up_to": "없음",
    "period": "Nov/2026",
    "reported_day": "2026-12-14",
-   "sec": null,
+   "sec": {
+    "eps_diluted": 1.58,
+    "filed": "2026-12-15",
+    "net_income": 4958000000,
+    "note": "SEC GAAP 초안, 조정 EPS·가이던스 없음",
+    "period_end": "2026-11-30",
+    "revenue": 22089000000
+   },
    "tk": "ORCL"
   }
  ]
