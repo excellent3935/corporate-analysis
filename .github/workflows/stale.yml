@@ -55,3 +55,20 @@ jobs:
           elif [ -n "$num" ]; then
             gh issue close "$num" --comment "미반영 보고서가 없어 닫습니다."
           fi
+      - name: 일정 데이터 신선도 점검 (36시간 넘게 갱신 안 되면 이슈)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          age=$(python - <<'PY'
+          import json, datetime as dt
+          a = json.load(open("data/calendar.json"))["asof"]
+          print(int((dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(a)).total_seconds() // 3600))
+          PY
+          )
+          num=$(gh issue list --state open --search "일정 데이터 갱신 중단 in:title" --json number --jq '.[0].number // empty')
+          if [ "$age" -gt 36 ]; then
+            msg="data/calendar.json이 ${age}시간째 갱신되지 않았습니다. 일정 수집(나스닥 API)이 막혔을 가능성이 큽니다. 이 상태에서는 실적 미반영 보고서 확인이 실제 발표를 놓칩니다."
+            if [ -n "$num" ]; then gh issue comment "$num" --body "$msg"; else gh issue create --title "일정 데이터 갱신 중단" --body "$msg"; fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "일정이 다시 갱신되어 닫습니다."
+          fi

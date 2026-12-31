@@ -841,15 +841,22 @@ def update_calendar(cta):
     tks = {t for t in cta["tickers"] if not t.isdigit()}
     kocache = {e["name"]: e["ko"] for e in old.get("econ", []) if e.get("ko")}
 
+    fails = {"n": 0, "ok": 0}
+
     def nq(path, day):
+        # 연속 6회 실패하고 성공이 한 번도 없으면 나스닥 API 차단으로 보고 즉시 포기한다(예전엔 타임아웃이 쌓여 1시간 넘게 걸렸다)
+        if fails["n"] >= 6 and not fails["ok"]:
+            return None
         for _ in range(2):
             try:
-                r = requests.get("https://api.nasdaq.com/api/calendar/" + path, headers=NQ_H, params={"date": day}, timeout=20)
+                r = requests.get("https://api.nasdaq.com/api/calendar/" + path, headers=NQ_H, params={"date": day}, timeout=(5, 12))
                 if r.ok:
+                    fails["ok"] += 1
                     return r.json()["data"]
             except Exception:
                 pass
             time.sleep(1)
+        fails["n"] += 1
         return None
 
     econ, earn, ok_e, ok_n = [], [], 0, 0
